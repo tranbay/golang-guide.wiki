@@ -1,0 +1,1 @@
+Giới thiệu những quy định cho người mới bắt đầu code golang
