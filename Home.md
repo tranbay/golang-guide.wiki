@@ -2,4 +2,4 @@ Danh sách những đầu mục
 * [Giới thiệu](Giới thiệu)
 * Hướng dẫn
 
-Giới thiệu
+<p><a href="/uri">Giới thiệu</a></p>
