@@ -1,3 +1,0 @@
-Đây là guide được tham khảo của bên UBER. Link gốc
-
-https://github.com/uber-go/guide/blob/master/style.md
