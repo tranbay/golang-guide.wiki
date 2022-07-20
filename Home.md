@@ -22,3 +22,5 @@ type Cache interface {
 type Options struct {
 	
 }
+
+**3, Struct , interface phải viết hoa và là danh từ**
